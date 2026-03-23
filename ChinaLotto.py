@@ -182,7 +182,7 @@ def get_weighted_nums(pool, count, target_type, algo, history_data):
 
 # ================= UI 布局 (严格复刻 PC 端 1-4 步骤) =================
 
-st.markdown("<h2 style='text-align: center; color: #2980b9;'>🚀 彩票量化分析终端</h2>", unsafe_allow_html=True)
+st.markdown("<h2 style='text-align: center; color: #2980b9;'>🚀 彩票分析工具</h2>", unsafe_allow_html=True)
 st.markdown("---")
 
 # 【步骤 1：选择类别】
